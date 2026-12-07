@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#191817">
+    <title>Surface Studies — Hybrid UI Kit</title>
+    <!-- gallery assets -->
+  </head>
+  <body>
+    <header class="top">
+      <button class="sidebar-trigger" aria-label="Collapse sidebar" aria-controls="sidebar" aria-expanded="true"><i data-icon="sidebar"></i></button>
+      <button class="drawer-trigger" aria-label="Open sidebar" aria-controls="workspace-drawer" aria-haspopup="dialog" aria-expanded="false"><i data-icon="sidebar"></i></button>
+      <div class="brand"><i data-icon="brand"></i>Surface Studies</div>
+      <span class="divider">/</span><span class="top-caption">Design system</span>
+      <div class="tools"><div id="picker"></div></div>
+    </header>
+    <aside id="sidebar" aria-label="Workspace sidebar">
+      <div class="eyebrow">BROWSE</div>
+      <nav aria-label="Views" class="views">
+        <a href="#library" title="Component library" aria-label="Component library"><i data-icon="display"></i><span class="ss-rail-label">Component library</span></a>
+        <a href="#workspace" title="Saved workspace" aria-label="Saved workspace"><i data-icon="sidebar"></i><span class="ss-rail-label">Saved workspace</span></a>
+      </nav>
+      <div class="eyebrow">COLLECTION</div><nav aria-label="Collection"></nav>
+      <nav aria-label="Workspace collections" hidden></nav>
+      <div class="sources"><div class="eyebrow">RESOURCES</div>
+        <a aria-label="Gogh palettes" title="Gogh palettes" href="https://github.com/Gogh-Co/Gogh"><i data-icon="palette"></i><span class="ss-rail-label">Gogh palettes</span><i data-icon="arrow"></i></a>
+      </div>
+    </aside>
+    <dialog class="workspace-drawer" id="workspace-drawer" aria-label="Workspace navigation">
+      <div class="drawer-heading"><strong>Workspace</strong><button aria-label="Close sidebar">Close</button></div>
+    </dialog>
+    <main>
+      <div id="library">
+      <div class="crumb">Workspace <span>/</span> Library <span>/</span> <b>Components</b></div>
+      <section class="hero"><div><div class="eyebrow"><i></i> FIELD GUIDE &nbsp;/&nbsp; VOL. 01</div><h1>Component library<span>.</span></h1>
+        <p>Interactive building blocks for interfaces with character.</p>
+        <div class="chips"><span><i data-icon="grid"></i><b id="total"></b> components</span><span><i data-icon="display"></i><b id="categories"></b> categories</span></div></div>
+        <div class="plate"><svg viewBox="0 0 370 170" class="terrain" aria-hidden="true"></svg><small>FIG 01 &nbsp; / &nbsp; SURFACE TOPOLOGY</small></div>
+      </section>
+      <section aria-label="Component collection"><div class="bar"><div><div class="eyebrow">SPECIMEN INDEX</div><h2><span id="category"></span> <small id="count"></small></h2></div>
+        <label class="search"><i data-icon="search"></i><input type="search" placeholder="Find a component…" aria-label="Find a component"><kbd>/</kbd></label></div>
+        <div class="grid"></div><div class="empty" hidden><h3>No matching components</h3><button>Clear filters</button></div>
+      </section>
+      </div>
+      <section id="workspace" hidden aria-label="Saved workspace"></section>
+    </main>
+    <script type="module">import "#surface/main";</script>
+  </body>
+</html>
